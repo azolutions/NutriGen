@@ -1,0 +1,24 @@
+# Allow only the public source tree. Keep local DNA and report files untracked.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/index.html
+!/styles.css
+!/app.js
+!/atlas.js
+!/build.js
+!/build-en.js
+!/diet.js
+!/en-data.json
+!/en-ui.json
+!/knowledge.js
+!/rules.js
+!/snapshot-08.js
+!/tests/
+!/tests/app.test.js
+!/tests/knowledge.test.js
+!/tests/languages.test.js
+!/tests/sample-23andme.txt
+!/tools/
+!/tools/check-alleles.js
